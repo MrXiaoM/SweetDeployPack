@@ -1,0 +1,13 @@
+name: SweetDeployPack
+version: '${version}'
+main: top.mrxiaom.sweet.deploypack.SweetDeployPack
+api-version: 1.13
+depend: []
+softdepend: 
+  - PlaceholderAPI
+authors: [ MrXiaoM ]
+folia-supported: true
+commands:
+  sweetdeploypack:
+    description: 'The main command of SweetDeployPack'
+    aliases: [ deploypack, sdp ]
